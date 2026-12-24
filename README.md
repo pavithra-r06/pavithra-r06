@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:5A0000,100:B00020&height=190&section=header&text=Pavithra%20R&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20Information%20Technology%20%7C%20SIMATS%20Engineering&descSize=16&descAlignY=60" alt="Pavithra R profile banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:5A0000,100:B00020&height=190&section=header&text=Pavithra%20R&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20Information%20Technology%20%7C%20&descSize=16&descAlignY=60" alt="Pavithra R profile banner"/>
 
 ### IT Undergraduate | AI/ML Enthusiast | Open-Source Contributor
 
